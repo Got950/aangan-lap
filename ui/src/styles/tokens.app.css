@@ -1,0 +1,45 @@
+/* App-level token extensions (Aangan LAP console). Kit tokens.css is copied verbatim and never edited (R-28).
+   Every size/colour used by components lives here or in tokens.css; components reference var(--*) only (DoD-17). */
+:root {
+  --vc-font-deva: 'Noto Sans Devanagari', 'Roboto', sans-serif;      /* D-15 */
+
+  --vc-avatar: 34px;              /* sidebar project block [kit §3] */
+  --vc-nav-radius: 6px;           /* nav rows, icon buttons [kit §3/§4] */
+  --vc-icon-sm: 16px;
+  --vc-icon-md: 20px;
+  --vc-table-head-h: 46px;        /* ≈ [kit §4] */
+  --vc-row-h: 44px;
+  --vc-chip-h: 20px;
+  --vc-pill-h: 18px;
+  --vc-dot: 8px;
+  --vc-toggle-w: 28px;
+  --vc-toggle-h: 14px;
+  --vc-toggle-knob: 10px;
+  --vc-modal-w: 500px;
+  --vc-tooltip-min: 200px;
+  --vc-launcher: 40px;
+  --vc-chart-h: 240px;
+  --vc-pre-max-h: 520px;
+  --vc-console-pane-h: 560px;
+  --vc-input-w-sm: 120px;
+  --vc-select-w: 180px;
+  --vc-stat-col-min: 260px;
+  --vc-border-w: 1px;
+  --vc-focus-w: 2px;
+  --vc-palette-w: 560px;
+  --vc-palette-top: 12vh;
+  --vc-scrim-modal: rgba(0, 0, 0, .5);
+
+  /* exit-id colour map (chart + pills) built only from kit status/series tokens */
+  --vc-exit-handoff: var(--vc-success);
+  --vc-exit-dq: var(--vc-error);
+  --vc-exit-transfer: var(--vc-brand-600);
+  --vc-exit-cap: var(--vc-warning);
+  --vc-exit-callback: var(--vc-series-serverless);
+  --vc-exit-unclear: var(--vc-series-instance);
+  --vc-exit-other: var(--vc-text-3);
+}
+
+/* Kit quirk: tokens.css re-declares `:root, [data-theme="dark"] { --vc-bg-surface }` after the light block,
+   so :root (the <html data-theme="light"> element) would keep the dark surface. Restore the light value. */
+[data-theme="light"] { --vc-bg-surface: #ffffff; }

@@ -1,0 +1,22 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Yes. It's me.
+user: It's a house.
+assistant: Thank you,
+user: Joint with my wife.
+assistant: Right, a house
+user: I need fifty lakh for ten years.
+assistant:  Perfect, so you need 50 lakh for 10 years, and the house is jointly owned with your wife. Do you have the original property papers available for verification later?
+user: What is the interest rate?
+assistant:  The exact interest rate will be shared by our senior loan expert once these quick details are done. For now, do you have the original property papers available for verification?
+user: The originals.
+user: are with me.
+assistant:  Great, originals are with you. Are you working in a job or running your own business, and does your income come into your bank account?
+user: Is approval guaranteed?
+assistant:  It is a pre-approved offer for you as an existing customer, but the final decision comes after the expert reviews your details and documents. Could you tell me if you are salaried or self-employed, and whether your income comes into your bank account?
+user: I am salaried.
+assistant: Got it, you are
+user: Salary comes in the bank.
+assistant:  Perfect, your salary comes into the bank. And roughly what would the house be worth in today’s market? Even a rough idea is fine.
+user: Okay.
+user: Are we done?
+assistant:  Almost done, just one last quick thing—could you share a rough idea of your house’s current market value? Even an approximate amount is fine.

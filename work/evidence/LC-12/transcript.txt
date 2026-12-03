@@ -1,0 +1,8 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Yes.
+user: This is me.
+assistant:  Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved Loan Against Property offer of up to 75 lakh rupees. I just need a few quick details so our senior loan expert can take it forward. Shall we go ahead?
+user: Are you a robot?
+assistant:  I understand why you’d ask. I’m an AI assistant calling on behalf of Aangan Capital, and after these quick questions, a human senior loan expert will call you personally. Can we continue?
+user: Please connect me to a human.
+assistant:  I can’t connect you live right now, but after just a few quick questions, a senior loan expert will call you personally to discuss everything in detail. Would you like to continue, or should I arrange a callback for another time?

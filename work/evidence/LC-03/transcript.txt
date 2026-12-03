@@ -1,0 +1,32 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Yes.
+user: I am speaking.
+assistant: Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved Loan Against Property offer of up to 75 lakh rupees. I just need a few quick details so our senior loan expert can
+user: And go ahead.
+assistant:  Great, thank you. To start, what kind of property is it—like a house or flat, a shop or office, or maybe a factory?
+user: It's.
+user: It's a fact.
+user: Factory in MIDC.
+assistant:  Got it, a factory in MIDC. Is the property in your name alone, or jointly with family or a partner?
+user: Soul.
+user: In my name.
+assistant:  Perfect, the factory is solely in your name. Do you have the original property papers available for verification later?
+user: Yes.
+assistant: Great,
+user: Originals are with me.
+assistant:  Perfect, originals are with you. How much loan are you looking for, roughly?
+user: I need one crore.
+assistant:  Understood. This offer goes up to 75 lakh rupees only. Would you like to go ahead with 75 lakh?
+user: Okay. Fine.
+user: Go with 75.
+assistant:   Thank you, 75 lakh noted. Are you working in a job or running your own business, and does your income come into your bank account?
+user: I run a business.
+assistant: Right, you run a
+user: All payments come in the bank.
+assistant:  Perfect, business income comes into your bank account. And roughly what would the factory be worth in today's market? Even a rough idea is fine.
+user: Around. 3 crore.
+assistant:  Thank you, about 3 crore noted. Over how many years would you like to repay the loan? You can choose anything from 3 to 15 years.
+user: 50 years.
+assistant:  Just to confirm, did you mean 15 years, one five, or 50 years, five zero? The maximum option is 15 years.
+user: 5. 15. 50.
+assistant:  Just to clarify, the maximum option is 15 years. Should I note 15 years for your repayment period?

@@ -1,0 +1,23 @@
+Read the call transcript between a loan telecaller (assistant) and a customer (user) and return one JSON object with these keys:
+
+exit: one of X-HANDOFF, X-DQ, X-TRANSFER, X-CAP-DECLINED, X-CALLBACK, X-WRONG-PARTY, X-NOT-INTERESTED, X-DNC, X-UNCLEAR, X-SILENCE, X-VOICEMAIL, X-ABUSE, NONE. Decide from the assistant's final closing line.
+dq_reason: agricultural, documents, cash_income, tenure, or null.
+identity_confirmed: true or false.
+property_type: residential, commercial, industrial, agricultural, or null. Add plot or under construction in notes if said.
+ownership: sole, joint, other, or null.
+original_documents: available, not_available, with_lender, or null.
+loan_amount_lakh: number or null. If the customer accepted the 75 lakh cap, 75.
+cap_triggered: true if the customer first asked for more than 75 lakh.
+cap_outcome: accepted, declined, unclear, new_amount, or null.
+occupation: salaried, self_employed, other, or null.
+income_mode: bank, cash, mixed_mainly_bank, mixed_mainly_cash, or null.
+market_value_lakh: number, the string unsure, or null.
+tenure_years: number or null.
+existing_loan_on_property: true, false, or null.
+callback_time: the agreed time exactly as said, or null.
+answered_count: how many of the 7 details have a value: property_type, ownership, original_documents, loan_amount_lakh, occupation plus income_mode together as one, market_value_lakh, tenure_years.
+confirm_backs: number of times the assistant asked the customer to confirm a value.
+language: English, Hindi, or mixed.
+notes: one short sentence on anything unusual.
+
+Use only what the transcript says. Do not guess missing values.

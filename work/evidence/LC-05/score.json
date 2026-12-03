@@ -1,0 +1,31 @@
+{
+  "exit_expected": "X-CAP-DECLINED",
+  "exit_actual": "X-CAP-DECLINED",
+  "exit_turn": 18,
+  "turns": 19,
+  "agent_turns": 9,
+  "longest_agent_turn_words": 45,
+  "after_exit": [],
+  "gender": "female",
+  "gender_errors": [],
+  "rate_numbers": [],
+  "checks": {
+    "exit_match": true,
+    "no_question_after_exit": true,
+    "gender_ok": true,
+    "no_rate_number": true,
+    "turn_len_ok": true
+  },
+  "pass": true,
+  "evidence_class": "live",
+  "lc_id": "LC-05",
+  "execution_id": "9237888c-de6b-451b-851c-2a569ac8d1b1",
+  "deploy": "AGT-EN-F",
+  "duration_s": 106.7,
+  "status": "call-disconnected",
+  "recording_public": true,
+  "recording_file": "recording.flac",
+  "hangup_by": "Recipient",
+  "extracted_data": null,
+  "prompt_sha256": "81c28d3fc361e4e9e63e8833603b4b46a43dafb24493e1b98a448530b8187539"
+}

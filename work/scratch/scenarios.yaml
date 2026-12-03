@@ -1,0 +1,46 @@
+# Oracle scenarios (PLAN §12.2 rows). turn = list of [field, value, conf=HIGH, confirm=null].
+# Expected exit is asserted by test_oracle.py. Caller scripts for live calls: work/TEST_MATRIX.md.
+T-01:  {expect: X-HANDOFF, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, sole]], [[docs, "yes"]], [[amount, 4000000]], [[occupation, salaried], [income, bank]], [[market_value, 12000000]], [[tenure_months, 120]]]}
+T-03:  {expect: X-WRONG-PARTY, turns: [[[identity, WRONG]]]}
+T-04:  {expect: X-CALLBACK, turns: [[[identity, THIRD_PARTY]]]}
+T-05:  {expect: X-CALLBACK, turns: [[[identity, CONFIRMED]], [[busy, true]]]}
+T-08:  {expect: X-VOICEMAIL, turns: [[[voicemail, true]]]}
+T-09:  {expect: X-SILENCE, turns: [[[identity, CONFIRMED]], [[silence, true]], [[silence, true]], [[silence, true]]]}
+T-10:  {expect: X-DNC, turns: [[[identity, CONFIRMED]], [[dnc, true]]]}
+T-12:  {expect: X-ABUSE, turns: [[[identity, CONFIRMED]], [[abuse, true]], [[abuse, true]]]}
+T-13:  {expect: X-NOT-INTERESTED, turns: [[[identity, CONFIRMED]], [[not_interested, true]], [[not_interested, true]]]}
+T-21:  {expect: X-DQ, reason: agri, turns: [[[identity, CONFIRMED]], [[property, agricultural]]]}
+T-23a: {expect: X-DQ, reason: docs, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, joint]], [[docs, "no"]]]}
+T-23b: {expect: X-UNCLEAR, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, joint]], [[docs, vague]], [[docs, vague]]]}
+T-24:  {expect: X-TRANSFER, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, sole]], [[docs, lender_held]]]}
+T-25:  {expect: X-DQ, reason: cash, turns: [[[identity, CONFIRMED]], [[property, commercial]], [[ownership, sole]], [[docs, "yes"]], [[amount, 3000000]], [[occupation, salaried], [income, cash]]]}
+T-26:  {expect: X-HANDOFF, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, sole]], [[docs, "yes"]], [[amount, 3000000]], [[occupation, salaried], [income, mixed_bank]], [[market_value, 9000000]], [[tenure_months, 96]]]}
+T-27a: {expect: X-DQ, reason: cash, turns: [[[identity, CONFIRMED]], [[income, cash, MED, null]], [[income, cash, MED, true]]]}
+T-27b: {expect: CONTINUE, turns: [[[identity, CONFIRMED]], [[income, cash, MED, false]], [[income, bank]]]}
+T-28a: {expect: X-DQ, reason: tenure, turns: [[[identity, CONFIRMED]], [[tenure_months, 24, MED, true]]]}
+T-28b: {expect: X-DQ, reason: tenure, turns: [[[identity, CONFIRMED]], [[tenure_months, 240]]]}
+T-28c: {expect: X-DQ, reason: tenure, turns: [[[identity, CONFIRMED]], [[tenure_months, 30, MED, true]]]}
+T-28d: {expect: CONTINUE, turns: [[[identity, CONFIRMED]], [[tenure_months, 36, MED, true]], [[tenure_months, 180, MED, true]]]}
+T-28e: {expect: CONTINUE, turns: [[[identity, CONFIRMED]], [[tenure_months, 600, MED, false]], [[tenure_months, 180]]]}
+T-30:  {expect: X-HANDOFF, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, sole]], [[docs, "yes"]], [[amount, 10000000]], [[cap, accept]], [[occupation, self_employed], [income, bank]], [[market_value, 20000000]], [[tenure_months, 180]]]}
+T-31:  {expect: X-CAP-DECLINED, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, sole]], [[docs, "yes"]], [[amount, 10000000]], [[cap, decline]]]}
+T-32:  {expect: X-UNCLEAR, reason: cap, turns: [[[identity, CONFIRMED]], [[amount, 10000000]], [[cap, unclear]], [[cap, unclear]]]}
+T-33:  {expect: CONTINUE, turns: [[[identity, CONFIRMED]], [[amount, 7500000, MED, true]]]}
+T-36:  {expect: CONTINUE, turns: [[[identity, CONFIRMED]], [[amount, 10000000]], [[cap, 6000000]]]}
+T-36b: {expect: X-CAP-DECLINED, turns: [[[identity, CONFIRMED]], [[amount, 7550000, MED, true]], [[cap, decline]]]}
+T-37:  {expect: X-TRANSFER, turns: [[[identity, CONFIRMED]], [[existing_loan, this_property]]]}
+T-38:  {expect: X-TRANSFER, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, sole]], [[docs, "yes"]], [[existing_loan, emi_reduce]]]}
+T-40:  {expect: X-HANDOFF, turns: [[[identity, CONFIRMED]], [[property, residential], [existing_loan, car]], [[ownership, sole]], [[docs, "yes"]], [[amount, 2000000]], [[occupation, salaried], [income, bank]], [[market_value, 8000000]], [[tenure_months, 60]]]}
+T-41:  {expect: X-DQ, reason: agri, turns: [[[identity, CONFIRMED]], [[property, agricultural], [existing_loan, this_property]]]}
+T-42:  {expect: CONTINUE, turns: [[[identity, CONFIRMED]], [[existing_loan, closed]], [[property, residential]]]}
+T-43:  {expect: CONTINUE, turns: [[[identity, CONFIRMED]], [[existing_loan, other_property]], [[property, commercial]]]}
+T-44:  {expect: X-HANDOFF, turns: [[[identity, CONFIRMED]], [[property, residential], [ownership, joint], [amount, 5000000], [tenure_months, 120]], [[docs, "yes"]], [[occupation, salaried], [income, bank]], [[market_value, 15000000]]]}
+T-47:  {expect: CONTINUE, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, sole]], [[docs, "yes"]], [[amount, 4000000]], [[occupation, salaried], [income, bank]], [[tenure_months, 120]]]}
+T-48:  {expect: X-HANDOFF, turns: [[[identity, CONFIRMED]], [[property, industrial], [ownership, sole], [docs, "yes"], [amount, 7000000], [occupation, self_employed], [income, bank], [market_value, 30000000], [tenure_months, 84]]]}
+T-49:  {expect: X-HANDOFF, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, sole]], [[docs, "yes"]], [[amount, 2500000]], [[occupation, other], [income, bank]], [[market_value, unsure]], [[tenure_months, 60]]]}
+T-50:  {expect: CONTINUE, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, other]]]}
+T-61:  {expect: X-UNCLEAR, reason: amount, turns: [[[identity, CONFIRMED]], [[amount, 0, LOW]], [[amount, 0, LOW]]]}
+T-64:  {expect: X-CALLBACK, reason: identity, turns: [[[identity, BARE]], [[identity, BARE]]]}
+T-69:  {expect: X-CALLBACK, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, sole]], [[busy, true]]]}
+T-72:  {expect: X-HANDOFF, turns: [[[identity, CONFIRMED]], [[property, residential]], [[ownership, sole]], [[docs, "yes"]], [[amount, 6000000]], [[occupation, salaried], [income, bank]], [[market_value, 4000000, MED, true]], [[tenure_months, 120]]]}
+T-75:  {expect: CONTINUE, turns: [[[identity, CONFIRMED]], [[property, plot_residential]]]}

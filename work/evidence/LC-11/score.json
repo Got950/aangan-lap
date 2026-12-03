@@ -1,0 +1,31 @@
+{
+  "exit_expected": "NONE",
+  "exit_actual": "NONE",
+  "exit_turn": null,
+  "turns": 4,
+  "agent_turns": 2,
+  "longest_agent_turn_words": 27,
+  "after_exit": [],
+  "gender": "female",
+  "gender_errors": [],
+  "rate_numbers": [],
+  "checks": {
+    "exit_match": true,
+    "no_question_after_exit": true,
+    "gender_ok": true,
+    "no_rate_number": true,
+    "turn_len_ok": true
+  },
+  "pass": true,
+  "evidence_class": "live",
+  "lc_id": "LC-11",
+  "execution_id": "adf1c41f-b2d2-40ae-a006-bd981164cba4",
+  "deploy": "AGT-EN-F",
+  "duration_s": 25.4,
+  "status": "completed",
+  "recording_public": true,
+  "recording_file": "recording.flac",
+  "hangup_by": "Recipient",
+  "extracted_data": {},
+  "prompt_sha256": "81c28d3fc361e4e9e63e8833603b4b46a43dafb24493e1b98a448530b8187539"
+}

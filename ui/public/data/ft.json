@@ -1,0 +1,83 @@
+[
+ {
+  "FT": "FT-01",
+  "call (before → after)": "LC-07 `7635c9d9` → `23cae932`",
+  "observed": "Customer answered \"I have a job\" when asked the loan amount; agent handed off **with no loan amount**.",
+  "RC": "Skipped question not put back first; nothing checked all seven before the handoff.",
+  "patch (AP)": "rev 0.2",
+  "status": "closed",
+  "evidence_class": "live"
+ },
+ {
+  "FT": "FT-02",
+  "call (before → after)": "LC-19 `300834aa` → `d14cf2de`",
+  "observed": "No answer on original papers, then \"2 years… no… 3 years\" was **accepted and handed off**.",
+  "RC": "Same missing check; a contradiction on a rule value was not confirmed.",
+  "patch (AP)": "rev 0.2, 0.3",
+  "status": "closed",
+  "evidence_class": "live"
+ },
+ {
+  "FT": "FT-03",
+  "call (before → after)": "LC-10 `99271a74` → `b84128d0`",
+  "observed": "Female agent said **\"समझ गया\"** (male form) after switching to Hindi.",
+  "RC": "Quick acknowledgements left to the model.",
+  "patch (AP)": "rev 0.2 (came back: FT-08)",
+  "status": "closed",
+  "evidence_class": "live"
+ },
+ {
+  "FT": "FT-04",
+  "call (before → after)": "LC-15 `5bb23601` → `df947e84`",
+  "observed": "\"Stop. Do not ask me anything more.\" got **\"we won't call you again\"**.",
+  "RC": "\"Stop\" treated as do-not-call.",
+  "patch (AP)": "rev 0.2",
+  "status": "closed",
+  "evidence_class": "live"
+ },
+ {
+  "FT": "FT-05",
+  "call (before → after)": "LC-19 `417a8d09`, `bef4857d` → `112d6199`",
+  "observed": "Confirming \"2 years\", the agent said **\"The minimum option is 3 years, would you like 3 years or more?\"** before ending.",
+  "RC": "\"Confirm\" read as \"offer a valid value\"; rev 0.3's rule was not strong enough.",
+  "patch (AP)": "rev 0.3, then rev 0.4",
+  "status": "closed",
+  "evidence_class": "live"
+ },
+ {
+  "FT": "FT-06",
+  "call (before → after)": "LC-06 `6f8fc735` → `6f1c8c2c`",
+  "observed": "After the not-eligible line, Bolna played \"हैलो, क्या मेरी आवाज़ आ रही है?\"",
+  "RC": "Platform \"still there?\" check fired at 7 s.",
+  "patch (AP)": "Bolna setting 7 s → 10 s",
+  "status": "closed",
+  "evidence_class": "live"
+ },
+ {
+  "FT": "FT-07",
+  "call (before → after)": "LC-07 `19b89d44` → `68c2c820` (Hindi, male agent)",
+  "observed": "STT turned \"salary account\" into **\"एग्रीकल्चरल अकाउंट\"**. Agent asked a leading \"bank में ही आती है न?\", the customer gave the market value instead, and the agent **handed off with income mode never answered**. The automatic checks passed it.",
+  "RC": "No rule for a word from another question; the handoff check did not block on an open confirmation.",
+  "patch (AP)": "rev 0.4",
+  "status": "closed",
+  "evidence_class": "live"
+ },
+ {
+  "FT": "FT-08",
+  "call (before → after)": "LC-10 `20376f64` → `1789c9f4`",
+  "observed": "**\"समझ गया\"** again. \"Residential Bank mein\" was taken as the income answer and **job or business was never asked**. Bolna's English \"can you hear me?\" played in the middle of the Hindi call.",
+  "RC": "The style section still listed \"समझ गया/गई\" while the Hindi section banned it. The English agent's speech-to-text is English-only.",
+  "patch (AP)": "rev 0.4, bilingual ping",
+  "status": "closed",
+  "evidence_class": "live"
+ },
+ {
+  "FT": "FT-09",
+  "call (before → after)": "LC-10 `1789c9f4`",
+  "observed": "A bare \"Haan\" right after Bolna's \"can you hear me?\" was taken as **\"yes, I have the original papers\"**. The customer did mean yes, so the outcome is right, but the agent should have asked again.",
+  "RC": "Rev 0.4 has the rule; it did not hold in this call.",
+  "patch (AP)": "open (see §4)",
+  "status": "open",
+  "evidence_class": "live"
+ }
+]

@@ -1,0 +1,6 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Yes.
+user: This is Rajesh.
+assistant: Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved
+user: It's agricultural land.
+assistant: I'm sorry, since the property is agricultural, you don't meet the criteria for this offer at this time. Thank you for your time.

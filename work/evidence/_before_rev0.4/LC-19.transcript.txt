@@ -1,0 +1,29 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Yes.
+user: I am speaking.
+assistant:  Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved Loan Against Property offer of up to 75 lakh rupees. I just need a few quick details so our senior loan expert can take it forward. Shall we go ahead?
+assistant: Hello, can you hear me?
+user: It's a house.
+assistant:  Okay, a house property. Is it in your name alone, or jointly with family or a partner?
+user: Sol.
+user: In my name.
+assistant:   Got it, the house is solely in your name. Do you have the original property papers available for verification later?
+user: Yes. Originals. are with me.
+assistant:   Perfect, original papers are with you. How much loan are you looking for, roughly?
+user: 20 lakh.
+assistant:   Noted, 20 lakh. Are you working in a job or running your own business, and does your income come into your bank account?
+user: I am salaried.
+assistant: Okay, salaried.
+user: Salary comes in the bank.
+assistant:  Great, your salary comes into the bank. And roughly what would the house be worth in today's market? Even a rough idea is fine.
+user: About.
+user: Amount 80 lakh.
+assistant:   Thank you, around 80 lakh market value. Over how many years would you like to repay the loan? You can choose anything from 3 to 15 years.
+user: 2 years.
+assistant:  Just to confirm, you would like to repay the loan in 2 years, two? The minimum option is 3 yearsΓÇöwould you like to choose 3 years or more?
+user: No.
+assistant: I'm sorry, since
+user: Only 2 years.
+assistant: I'm sorry, since
+user: I do not want. 3 years.
+assistant: I'm sorry, since the repayment period has to be between 3 and 15 years, you don't meet the criteria for this offer at this time. Thank you for your time.

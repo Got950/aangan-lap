@@ -1,0 +1,4 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Who is this?
+user: Where did you get my number?
+assistant:  Thanks for asking. I am Ananya from Aangan Capital, and I am calling because you are an existing customer with us. Am I speaking with Rajesh ji?

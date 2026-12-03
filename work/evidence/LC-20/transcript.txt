@@ -1,0 +1,3 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Wrong number.
+assistant: Oh, I'm sorry for the trouble. Have a good day.

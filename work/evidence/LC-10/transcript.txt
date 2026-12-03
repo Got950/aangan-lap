@@ -1,0 +1,21 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Yes.
+user: I am speaking.
+assistant: Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved Loan Against Property offer of up to 75 lakh rupees. I just need a few quick details so our senior loan expert can take it forward. Is now a
+user: Hindi mein baat karo please.
+assistant:  बिल्कुल, हिंदी में बात करते हैं Rajesh जी। आप Aangan Capital के पुराने कस्टमर हैं, इसलिए आपके लिए 75 लाख रुपये तक का प्री-अप्रूव्ड लोन अगेंस्ट प्रॉपर्टी ऑफ़र है। बस कुछ छोटी-सी जानकारी चाहिए, ताकि हमारे सीनियर लोन एक्सपर्ट आगे बात कर सकें। शुरू करें?
+user: Makaan hai.
+assistant:  ठीक है, आपके पास मकान है। यह प्रॉपर्टी सिर्फ़ आपके नाम पर है, या परिवार या किसी पार्टनर के साथ जॉइंट में?
+user: Joint.
+assistant:   नोट कर लिया, जॉइंट प्रॉपर्टी है। प्रॉपर्टी के ओरिजिनल पेपर्स आपके पास हैं? बाद में वेरिफ़िकेशन के लिए चाहिए होंगे।
+assistant: Hello, can you hear me? हैलो, आवाज़ आ रही है?
+user: Haan.
+assistant:    बढ़िया, ओरिजिनल पेपर्स उपलब्ध हैं। आपको लगभग कितने लोन की ज़रूरत है?
+user: 40 lakh.
+assistant:    ठीक है, 40 लाख। आपकी कमाई नौकरी से होती है या अपने बिज़नेस से, और पैसा बैंक अकाउंट में आता है या कैश में?
+user: Salary bank mein.
+assistant:    बढ़िया, सैलरी बैंक अकाउंट में आती है। आज के हिसाब से प्रॉपर्टी की मार्केट वैल्यू लगभग कितनी होगी? अंदाज़ा भी चलेगा।
+user: 80 lakh.
+assistant:     ठीक है, मार्केट वैल्यू लगभग 80 लाख। लोन कितने साल में चुकाना ठीक रहेगा? 3 से 15 साल तक का ऑप्शन है।
+user: 10 saal.
+assistant: बढ़िया, 10 साल। धन्यवाद, सारी जानकारी नोट हो गई है। हमारे सीनियर लोन एक्सपर्ट जल्द ही आपको कॉल करके सही इंटरेस्ट रेट और आगे की प्रक्रिया बताएँगे। आपका दिन शुभ हो।

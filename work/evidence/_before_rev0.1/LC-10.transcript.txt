@@ -1,0 +1,20 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Yes.
+user: I am speaking.
+assistant: Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved Loan Against
+user: Hindi mein baat. Baat karo. Karo please.
+assistant:  बिल्कुल, राजेश जी। आप Aangan Capital के पुराने कस्टमर हैं, इसलिए आपके लिए 75 लाख रुपये तक का प्री-अप्रूव्ड लोन अगेंस्ट प्रॉपर्टी ऑफ़र है। बस कुछ छोटी-सी जानकारी चाहिए, ताकि हमारे सीनियर लोन एक्सपर्ट आगे बात कर सकें। शुरू करें?
+user: Joint.
+assistant:  ठीक है, प्रॉपर्टी जॉइंट नाम पर है। प्रॉपर्टी किस तरह की है, घर या फ़्लैट, दुकान या ऑफ़िस, या कोई फ़ैक्ट्री?
+user: Haan.
+assistant:   समझ गया, लेकिन प्रॉपर्टी किस टाइप की है, जैसे घर, फ़्लैट, दुकान, ऑफ़िस या फ़ैक्ट्री?
+user: Haan, original hain.
+assistant:   बढ़िया, ओरिजिनल डॉक्यूमेंट्स आपके पास हैं। प्रॉपर्टी किस तरह की है, घर, फ़्लैट, दुकान, ऑफ़िस या फ़ैक्ट्री?
+user: 40 lakh.
+assistant:   ठीक है, 40 लाख लोन चाहिए। प्रॉपर्टी किस टाइप की है, जैसे घर, फ़्लैट, दुकान, ऑफ़िस या फ़ैक्ट्री?
+user: Salary bank mein.
+assistant:    समझ गई, आपकी सैलरी बैंक अकाउंट में आती है। बस प्रॉपर्टी का टाइप बता दीजिए—घर, फ़्लैट, दुकान, ऑफ़िस या फ़ैक्ट्री?
+user: 80 lakh.
+assistant:    समझ गई। यह ऑफ़र ज़्यादा से ज़्यादा 75 लाख तक है। क्या 75 लाख के साथ आगे बढ़ें?
+user: 10 saal.
+assistant:    ठीक है, 10 साल में चुकाना है। बस एक बात कन्फ़र्म कर लें—क्या 75 लाख के साथ आगे बढ़ना ठीक रहेगा?

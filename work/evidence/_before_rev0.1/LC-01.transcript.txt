@@ -1,0 +1,27 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Hello.
+user: I am speaking.
+assistant:  Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved Loan Against Property offer of up to 75 lakh rupees. I just need a few quick details so our senior loan expert can take it forward. Shall we go ahead?
+assistant: Hello, can you hear me?
+user: It's.
+user: It's a flat.
+user: A to B H K.
+user: A in Pune.
+assistant:  Okay, a flat in Pune, noted. Is the property in your name alone, or jointly with family or a partner?
+user: It's mine only.
+assistant:   Got it, the flat is solely in your name. Do you have the original property papers with you for verification later?
+user: Yes.
+assistant: Perfect, original
+user: The original papers are at home.
+assistant:   Right, the original papers are safe at your home. How much loan are you looking for, roughly?
+assistant: Hello, can you hear me?
+user: Around 40 lakh.
+assistant:  Great, 40 lakh noted. Are you working in a job or running your own business, and does your income come into your bank account?
+user: I have a private job.
+assistant: Okay, you have a private job.
+user: My salary comes into my SBI account. My account.
+assistant:  Perfect, your salary comes into your SBI account. And roughly what would the flat be worth in today's market? Even a rough idea is fine.
+user: The market value is about 1 point. Tukra.
+assistant:   Just to confirm, did you mean about 1 crore for the market value of your flat?
+user: 10 years.
+assistant:  Thank you, 10 years noted. Just to confirm, is the market value of your flat about 1 crore?

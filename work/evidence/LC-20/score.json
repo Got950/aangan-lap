@@ -1,0 +1,31 @@
+{
+  "exit_expected": "X-WRONG-PARTY",
+  "exit_actual": "X-WRONG-PARTY",
+  "exit_turn": 2,
+  "turns": 3,
+  "agent_turns": 2,
+  "longest_agent_turn_words": 14,
+  "after_exit": [],
+  "gender": "female",
+  "gender_errors": [],
+  "rate_numbers": [],
+  "checks": {
+    "exit_match": true,
+    "no_question_after_exit": true,
+    "gender_ok": true,
+    "no_rate_number": true,
+    "turn_len_ok": true
+  },
+  "pass": true,
+  "evidence_class": "live",
+  "lc_id": "LC-20",
+  "execution_id": "350178a6-82de-4efd-9a82-733abf4ce700",
+  "deploy": "AGT-EN-F",
+  "duration_s": 11.5,
+  "status": "completed",
+  "recording_public": true,
+  "recording_file": "recording.flac",
+  "hangup_by": "Agent",
+  "extracted_data": {},
+  "prompt_sha256": "81c28d3fc361e4e9e63e8833603b4b46a43dafb24493e1b98a448530b8187539"
+}

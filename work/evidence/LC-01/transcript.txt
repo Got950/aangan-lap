@@ -1,0 +1,27 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Hello.
+user: I am speaking.
+assistant:  Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved Loan Against Property offer of up to 75 lakh rupees. I just need a few quick details so our senior loan expert can take it forward. Shall we go ahead?
+user: Okay. Tell me.
+assistant:  Great, thank you. First, what kind of property is it—like a house or flat, a shop or office, or maybe a factory?
+user: It's a flat.
+assistant: Okay,
+user: R2 BHK in Pune.
+assistant:  Perfect, a 2 BHK flat in Pune. Is the property in your name alone, or jointly with family or a partner?
+user: It's mine only.
+assistant:  Got it, the flat is solely in your name. Do you have the original property papers with you for verification later?
+user: Yes.
+assistant: Great, original papers
+user: The original papers are at home.
+assistant:  Perfect, as long as the original papers are at home and available for verification, that's fine. How much loan are you looking for, roughly?
+user: Around 40 lakh.
+assistant:  Thank you, 40 lakh noted. Are you working in a job or running your own business, and does your income come into your bank account?
+user: I have a.
+user: Have a private job.
+assistant: Okay, you have a
+user: My salary comes into my SBI account.
+assistant:  Great, salary from your private job comes into your SBI account. And roughly what would the flat be worth in today's market? Even a rough idea is fine.
+user: The market value is about 1.2 crore.
+assistant:  Thank you, about 1.2 crore market value noted. Over how many years would you like to repay the loan? You can choose anything from 3 to 15 years.
+user: 10 years.
+assistant: Thank you, I've noted everything. A senior loan expert will call you back shortly with the exact interest rates and next steps. Have a great day!

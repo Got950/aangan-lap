@@ -1,0 +1,44 @@
+{
+  "_doc": "PLAN §6.12 / G-cfg. Keys are dotted paths searched anywhere in an exported Bolna agent JSON (suffix match). Per-deployment values under deployments.",
+  "common": {
+    "llm_agent.temperature": 0.2,
+    "llm_agent.max_tokens": 300,
+    "task_config.use_fillers": false,
+    "task_config.backchanneling": false,
+    "task_config.call_terminate": 600,
+    "task_config.hangup_after_LLMCall": true,
+    "task_config.hangup_after_silence": 25,
+    "task_config.number_of_words_for_interruption": 2,
+    "transcriber.endpointing": 600,
+    "task_config.discard_pre_welcome_utterance": true
+  },
+  "min": {
+    "llm_agent.max_tokens": 240,
+    "task_config.call_terminate": 600
+  },
+  "deployments": {
+    "AGT-EN-F": {
+      "transcriber.language": "en",
+      "_voice_gender": "female",
+      "_welcome": "EN"
+    },
+    "AGT-HI-F": {
+      "transcriber.language": "hi",
+      "_voice_gender": "female",
+      "_welcome": "HI"
+    },
+    "AGT-HI-M": {
+      "transcriber.language": "hi",
+      "_voice_gender": "male",
+      "_welcome": "HI"
+    }
+  },
+  "welcome": {
+    "EN": "Hello, this is {agent_name} from {company_name}. This call may be recorded for quality.",
+    "HI": "नमस्ते, {company_name} की तरफ़ से {agent_name} की कॉल है। यह कॉल क्वालिटी के लिए रिकॉर्ड हो सकती है।"
+  },
+  "check_user_online_message": {
+    "EN": "Hello, can you hear me? हैलो, आवाज़ आ रही है?",
+    "HI": "हैलो, क्या मेरी आवाज़ आ रही है?"
+  }
+}

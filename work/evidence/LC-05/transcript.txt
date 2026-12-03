@@ -1,0 +1,19 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Yes.
+user: This is me.
+assistant:  Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved Loan Against Property offer of up to 75 lakh rupees. I just need a few quick details so our senior loan expert can take it forward. Shall we go ahead?
+user: It's a residential bungalow.
+assistant:  Great, a residential bungalow. Is the property in your name alone, or jointly with family or a partner?
+user: Sole ownership.
+assistant:   Okay, sole ownership noted. Do you have the original property papers available for verification later?
+user: Yes.
+user: I have the originals.
+assistant:   Perfect, originals are with you. How much loan are you looking for, roughly?
+user: I need one point five crore.
+assistant:   Understood. This offer goes up to 75 lakh only. Would you like to go ahead with 75 lakh, or is that too low for your needs?
+user: No.
+assistant: I understand. This
+user: I do not want seventy-five lakh.
+assistant: I
+user: It is too small.
+assistant:  I understand. This offer goes up to 75 lakh only, so we'll leave it here for now. Thank you for your time.

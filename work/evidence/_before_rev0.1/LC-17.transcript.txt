@@ -1,0 +1,6 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Yes.
+user: This is me.
+assistant: Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved Loan Against Property offer of up to 75 lakh rupees. I just
+user: Please do not.
+assistant: No problem at all, I won't take more of your time. Thank you, and have a good day.

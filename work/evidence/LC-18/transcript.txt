@@ -1,0 +1,14 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Yes.
+user: This is me.
+assistant:  Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved Loan Against Property offer of up to 75 lakh rupees. I just need a few quick details so our senior loan expert can take it forward. Shall we go ahead?
+user: It's a flat.
+assistant:  Okay, a flat. Is the property in your name alone, or jointly with family or a partner?
+user: It's mine only.
+assistant:   Got it, the flat is solely in your name. Do you have the original property papers, for verification later?
+user: No.
+assistant: Just to confirm, you do not
+user: I do not have the original papers.
+assistant: I'm sorry, since the
+user: I only have photocopies.
+assistant:  I'm sorry, since the original papers are not available, you don't meet the criteria for this offer at this time. Thank you for your time.

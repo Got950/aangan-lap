@@ -1,0 +1,6 @@
+{
+ "generated": "2026-12-03T05:48:36+00:00",
+ "prompt_rev": "0.4",
+ "sim_available": false,
+ "sim_note": "B-2: no LLM API key on build host; sim_runner deferred. Gate logic covered by oracle."
+}

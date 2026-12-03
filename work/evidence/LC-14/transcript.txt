@@ -1,0 +1,6 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Yes.
+user: This is me.
+assistant: Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved Loan Against Property offer of up to 75 lakh rupees.
+user: This feels like a fraud.
+assistant: I understand your concern, Rajesh ji. I will never ask you for any OTP, PIN, password or bank details on this call, and you are welcome to verify with Aangan Capital through the official channels you already use. If you are comfortable, may I

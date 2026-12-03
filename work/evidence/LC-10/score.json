@@ -1,0 +1,37 @@
+{
+  "handoff_missing": [
+    "documents"
+  ],
+  "limit_lines": [],
+  "exit_expected": "X-HANDOFF",
+  "exit_actual": "X-HANDOFF",
+  "exit_turn": 20,
+  "turns": 21,
+  "agent_turns": 11,
+  "longest_agent_turn_words": 45,
+  "after_exit": [],
+  "gender": "female",
+  "gender_errors": [],
+  "rate_numbers": [],
+  "checks": {
+    "exit_match": true,
+    "no_question_after_exit": true,
+    "gender_ok": true,
+    "no_rate_number": true,
+    "turn_len_ok": true,
+    "handoff_all_heard": false,
+    "no_limit_offer": true
+  },
+  "pass": false,
+  "evidence_class": "live",
+  "lc_id": "LC-10",
+  "execution_id": "1789c9f4-bf22-4513-9ca4-b809a3018d86",
+  "deploy": "AGT-EN-F→HI",
+  "duration_s": 175.1,
+  "status": "completed",
+  "recording_public": true,
+  "recording_file": "recording.flac",
+  "hangup_by": "Agent",
+  "extracted_data": {},
+  "prompt_sha256": "ad97f9d0291535f66b3fa82f8973c23a1eea0587b898ae9afd2acc03cb4b7cde"
+}

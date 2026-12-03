@@ -1,0 +1,48 @@
+{
+  "old_account_2026-12-02": {
+    "agents": {
+      "AGT-EN-F": "e1560fb6-be7a-4c1c-97c4-4812b5cf9dcd",
+      "AGT-HI-F": "c6a41dfe-9f5f-418b-85b6-c06d3a2f1692",
+      "AGT-HI-M": "6eea95f8-6ad2-44a6-ace3-fc6ca6209a74"
+    },
+    "deployed": {
+      "AGT-EN-F": {
+        "date_ist": "2026-12-02",
+        "template_sha256": "81c28d3fc361e4e9e63e8833603b4b46a43dafb24493e1b98a448530b8187539",
+        "deployed_sha256": "343c57afd5a82df100c8b9311a86bab2416df93ffc7cc8b24fe3b33017841c58"
+      },
+      "AGT-HI-F": {
+        "date_ist": "2026-12-02",
+        "template_sha256": "81c28d3fc361e4e9e63e8833603b4b46a43dafb24493e1b98a448530b8187539",
+        "deployed_sha256": "6bf6d335ef35881bd421e38c9808ad3a26224f288918473a9468b385413579de"
+      },
+      "AGT-HI-M": {
+        "date_ist": "2026-12-02",
+        "template_sha256": "81c28d3fc361e4e9e63e8833603b4b46a43dafb24493e1b98a448530b8187539",
+        "deployed_sha256": "065142d361c436d6bba868d0fc28f375e21a3aab32453174f9602d45e2985461"
+      }
+    }
+  },
+  "agents": {
+    "AGT-EN-F": "83e6170b-484d-4f95-af26-6cf633f88d57",
+    "AGT-HI-F": "c6674073-5995-4f35-8967-7aab219fbf2b",
+    "AGT-HI-M": "8628e2e5-2192-4d1a-9dd0-551a56f43040"
+  },
+  "deployed": {
+    "AGT-EN-F": {
+      "date_ist": "2026-12-03",
+      "template_sha256": "ad97f9d0291535f66b3fa82f8973c23a1eea0587b898ae9afd2acc03cb4b7cde",
+      "deployed_sha256": "f18ddc8ead50ba850220e8e7cc0be23450fb3e3f6254b75df7ce40935f300902"
+    },
+    "AGT-HI-F": {
+      "date_ist": "2026-12-03",
+      "template_sha256": "ad97f9d0291535f66b3fa82f8973c23a1eea0587b898ae9afd2acc03cb4b7cde",
+      "deployed_sha256": "0a0ee48381c4f3ccc757a1f56b137c37333a0057caa05d7839a3553c4852c685"
+    },
+    "AGT-HI-M": {
+      "date_ist": "2026-12-03",
+      "template_sha256": "ad97f9d0291535f66b3fa82f8973c23a1eea0587b898ae9afd2acc03cb4b7cde",
+      "deployed_sha256": "475faccbea292f205421efe7518aaa64ab9e9940b59dfd5424f20e88d5e08ce3"
+    }
+  }
+}

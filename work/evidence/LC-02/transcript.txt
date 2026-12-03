@@ -1,0 +1,15 @@
+assistant: Hello, this is Ananya from Aangan Capital. This call may be recorded for quality.
+user: Yes.
+user: This is me.
+assistant:  Thank you, Rajesh ji. Since you're an existing Aangan Capital customer, you have a pre-approved Loan Against Property offer of up to 75 lakh rupees. I just need a few quick details so our senior loan expert can take it forward. Shall we go ahead?
+user: It's a shock.
+assistant:  Okay, a shop property. Is it in your name alone, or jointly with family or a partner?
+user: Joint with.
+user: With my brother.
+assistant:   Got it, the shop is jointly owned with your brother. Do you have the original property papers available for verification later?
+user: Yes.
+assistant: Great,
+user: I have the originals.
+assistant:  Perfect, originals are with you. How much loan are you looking for, roughly?
+user: I already have a loan on this shop with HDFC.
+assistant: Thanks for telling me. Since there's already a loan on this property, a specialist for loan transfer will contact you shortly. Thank you!

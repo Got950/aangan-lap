@@ -1,0 +1,31 @@
+{
+  "exit_expected": "X-HANDOFF",
+  "exit_actual": "NONE",
+  "exit_turn": null,
+  "turns": 32,
+  "agent_turns": 14,
+  "longest_agent_turn_words": 38,
+  "after_exit": [],
+  "gender": "female",
+  "gender_errors": [],
+  "rate_numbers": [],
+  "checks": {
+    "exit_match": false,
+    "no_question_after_exit": true,
+    "gender_ok": true,
+    "no_rate_number": true,
+    "turn_len_ok": true
+  },
+  "pass": false,
+  "evidence_class": "live",
+  "lc_id": "LC-03",
+  "execution_id": "9d586f58-9578-46e0-ab02-792a71601385",
+  "deploy": "AGT-EN-F",
+  "duration_s": 177.1,
+  "status": "call-disconnected",
+  "recording_public": true,
+  "recording_file": "recording.flac",
+  "hangup_by": "Recipient",
+  "extracted_data": null,
+  "prompt_sha256": "81c28d3fc361e4e9e63e8833603b4b46a43dafb24493e1b98a448530b8187539"
+}

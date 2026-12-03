@@ -1,0 +1,31 @@
+{
+  "exit_expected": "X-DQ{cash}",
+  "exit_actual": "X-DQ",
+  "exit_turn": 15,
+  "turns": 16,
+  "agent_turns": 10,
+  "longest_agent_turn_words": 52,
+  "after_exit": [],
+  "gender": "female",
+  "gender_errors": [],
+  "rate_numbers": [],
+  "checks": {
+    "exit_match": true,
+    "no_question_after_exit": true,
+    "gender_ok": true,
+    "no_rate_number": true,
+    "turn_len_ok": true
+  },
+  "pass": true,
+  "evidence_class": "live",
+  "lc_id": "LC-08",
+  "execution_id": "8e73af04-60d7-4964-8bcc-4adf8852e458",
+  "deploy": "AGT-HI-F",
+  "duration_s": 185.8,
+  "status": "completed",
+  "recording_public": true,
+  "recording_file": "recording.flac",
+  "hangup_by": "Agent",
+  "extracted_data": {},
+  "prompt_sha256": "81c28d3fc361e4e9e63e8833603b4b46a43dafb24493e1b98a448530b8187539"
+}

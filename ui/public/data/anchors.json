@@ -1,0 +1,50 @@
+{
+ "X-HANDOFF": {
+  "EN": "a senior loan expert will call you back shortly",
+  "HI": "सीनियर लोन एक्सपर्ट जल्द ही आपको कॉल करके"
+ },
+ "X-DQ": {
+  "EN": "you don't meet the criteria for this offer at this time",
+  "HI": "अभी इस ऑफ़र के लिए एलिजिबल नहीं हैं"
+ },
+ "X-TRANSFER": {
+  "EN": "a specialist for loan transfer will contact you shortly",
+  "HI": "लोन ट्रांसफ़र स्पेशलिस्ट जल्द ही आपसे संपर्क करेंगे"
+ },
+ "X-CAP-DECLINED": {
+  "EN": "so we'll leave it here for now",
+  "HI": "अभी के लिए इसे यहीं रोकते हैं"
+ },
+ "X-CALLBACK": {
+  "EN": "we'll call you back then",
+  "HI": "हम आपको उसी समय दोबारा कॉल करेंगे"
+ },
+ "X-WRONG-PARTY": {
+  "EN": "sorry for the trouble",
+  "HI": "आपको तकलीफ़ हुई"
+ },
+ "X-NOT-INTERESTED": {
+  "EN": "i won't take more of your time",
+  "HI": "आपका और समय नहीं लेते"
+ },
+ "X-DNC": {
+  "EN": "we won't call you again about this",
+  "HI": "इस बारे में आपको दोबारा कॉल नहीं आएगा"
+ },
+ "X-UNCLEAR": {
+  "EN": "we'll try you again a little later",
+  "HI": "हम थोड़ी देर बाद आपको फिर से कॉल करेंगे"
+ },
+ "X-SILENCE": {
+  "EN": "so i'll end the call here",
+  "HI": "इसलिए कॉल यहीं ख़त्म करते हैं"
+ },
+ "X-VOICEMAIL": {
+  "EN": "we'll call again later",
+  "HI": "हम बाद में फिर कॉल करेंगे"
+ },
+ "X-ABUSE": {
+  "EN": "end this call now",
+  "HI": "यह कॉल अब यहीं समाप्त की जा रही है"
+ }
+}
